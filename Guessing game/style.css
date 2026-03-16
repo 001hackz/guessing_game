@@ -1,0 +1,57 @@
+body{
+    background: linear-gradient(#00C6FF,#0072FF);
+    background-attachment: fixed;
+}
+#sub{
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 20px;
+    width: 100px;
+    height: 30px;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    transition: 1.5s;
+    
+}
+#sub:hover{
+    background-color: #0072FF;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.75);
+
+    
+}
+#guess{
+     display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 20px;
+    width: 200px;
+    height: 30px;
+    font-size: 20px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    color: black;
+}
+#high, #low, #correct{
+    display: flex;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 20px;
+    
+}
+#high{
+    color: red;
+}
+#low{
+    color: blue;
+}
+#correct{
+    color: green;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guess a Number</title>
+    <style>
+        body { background: linear-gradient(#00C6FF, #0072FF); background-attachment: fixed; }
+        h1 { text-align: center; }
+        #guess, #sub { display: block; margin: 20px auto; font-size: 20px; }
+        #guess { width: 200px; height: 30px; text-align: center; }
+        #sub { width: 100px; height: 30px; }
+        #high { color: red; text-align: center; font-size: 20px; }
+        #low { color: blue; text-align: center; font-size: 20px; }
+        #correct { color: green; text-align: center; font-size: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Guess a number between 1 and 100</h1>
+    <input type="number" id="guess">
+    <button id="sub">Submit</button>
+    <p id="high"></p>
+    <p id="low"></p>
+    <p id="correct"></p>
+
+    <script>
+        let num = Math.floor(Math.random() * 100) + 1;
+
+        document.getElementById("sub").onclick = function () {
+            const guess = parseInt(document.getElementById("guess").value);
+            document.getElementById("high").innerHTML = "";
+            document.getElementById("low").innerHTML = "";
+            document.getElementById("correct").innerHTML = "";
+
+            if (guess > num) {
+                document.getElementById("high").innerHTML = "Too high!";
+            } else if (guess < num) {
+                document.getElementById("low").innerHTML = "Too low!";
+            } else {
+                document.getElementById("correct").innerHTML = "Correct! The number was " + num;
+                num = Math.floor(Math.random() * 100) + 1;
+            }
+        };
+    </script>
+</body>
+</html>
